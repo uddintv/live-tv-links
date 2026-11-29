@@ -42,6 +42,7 @@ CHANNEL_IDS = {
     "EKATTOR TV": "@EkattorTelevision",
     "JAMUNA TV": "@JamunaTVbd",
     "DBC NEWS": "@dbcnewstv",
+    "CHANNEL I": "@ChanneliLive24",
     "ATN NEWS": "@atnnewsltd",
     "NTV BANGLA": "@NTVDigitalLive",
     "RTV BANGLA": "@RtvLiveBD",
